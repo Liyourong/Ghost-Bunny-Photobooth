@@ -1,0 +1,16 @@
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/CMakeFiles/lib.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/CMakeFiles/masssprings_dense.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/CMakeFiles/masssprings_sparse.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/CMakeFiles/edit_cache.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/CMakeFiles/rebuild_cache.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/glad/CMakeFiles/glad.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/glad/CMakeFiles/edit_cache.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/glad/CMakeFiles/rebuild_cache.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/glfw/CMakeFiles/edit_cache.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/glfw/CMakeFiles/rebuild_cache.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/glfw/src/CMakeFiles/glfw.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/glfw/src/CMakeFiles/edit_cache.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/glfw/src/CMakeFiles/rebuild_cache.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/stb_image/CMakeFiles/igl_stb_image.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/stb_image/CMakeFiles/edit_cache.dir
+/Users/liyourong/csc317/computer-graphics-mass-spring-systems/build/stb_image/CMakeFiles/rebuild_cache.dir
